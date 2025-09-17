@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Leste</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <div class="logo">BL</div>
+            <div class="brand">
+                <h1>Box Leste</h1>
+                <p>Benefícios Exclusivos</p>
+            </div>
+        </div>
+        
+        <div class="nav-container">
+            <nav class="nav-tabs">
+                <button class="tab active">Início</button>
+                <button class="tab">Planos</button>
+                <button class="tab">Parceiros</button>
+            </nav>
+            
+            <div class="buttons">
+                <a href="#" class="download-btn">
+                    <span class="app-icon">📱</span>
+                    <span class="app-text">
+                        <small>Baixar na</small>
+                        <strong>App Store</strong>
+                    </span>
+                </a>
+                <a href="#" class="download-btn">
+                    <span class="app-icon">🤖</span>
+                    <span class="app-text">
+                        <small>Disponível no</small>
+                        <strong>Google Play</strong>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="white-section" style="display: block;">
+            <div class="container">
+                <h2>Economize com<br><span class="accent">Box Leste</span></h2>
+                <p class="section-description">
+                    Assinatura mensal que dá acesso a<br>
+                    descontos em estabelecimentos<br>
+                    parceiros. Comece a economizar hoje<br>
+                    mesmo!
+                </p>
+
+                <div class="features-box">
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <span>📱</span>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Qr Code</h3>
+                            <p>Resgate fácil</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <span>💰</span>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Economia Real</h3>
+                            <p>Mensalmente</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-primary">Ver Benefícios</button>
+
+                <div class="stats-grid">
+                    <div class="stat">
+                        <h3>R$50,00+</h3>
+                        <p>Economia média/mês</p>
+                    </div>
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Usuários ativos</p>
+                    </div>
+                    <div class="stat">
+                        <h3>5+</h3>
+                        <p>Parceiros</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>Como funciona o Box Leste?</h2>
+                    <p>
+                        Pague uma pequena mensalidade e tenha<br>
+                        acesso a descontos exclusivos em nossos<br>
+                        parceiros. Economia garantida todos os<br>
+                        meses!
+                    </p>
+                    <button class="btn-primary" onclick="switchTab(1)">Ver Planos</button>
+                    <button class="btn-outline" onclick="switchTab(2)">Ver Parceiros</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="white-section" style="display: none;">
+            <div class="container plans">
+                <h2>Escolha seu plano</h2>
+                <p>
+                    Selecione o plano que melhor se adapta<br>
+                    ao seu perfil de consumo e comece a<br>
+                    economizar hoje mesmo.
+                </p>
+
+                <div class="plan-card">
+                    <h3>Básico</h3>
+                    <div class="plan-price">
+                        R$10,99 <span>/mês</span>
+                        <small>De R$14,99</small>
+                    </div>
+                    <ul class="plan-features">
+                        <li>Desconto de 10% em combustível</li>
+                        <li>5% de desconto da loja</li>
+                        <li>Cupons semanais especiais</li>
+                        <li>Resgate fácil</li>
+                    </ul>
+                    <button class="btn-primary">Escolher Plano</button>
+                </div>
+
+                <div class="plan-card">
+                    <h3>Família</h3>
+                    <div class="plan-price">
+                        R$34,99 <span>/mês</span>
+                        <small>De R$44,99</small>
+                    </div>
+                    <ul class="plan-features">
+                        <li>Até 4 usuários inclusos</li>
+                        <li>Desconto de 10% em combustível</li>
+                        <li>5% de desconto da loja</li>
+                        <li>Cupons semanais especiais</li>
+                        <li>Resgate fácil</li>
+                    </ul>
+                    <button class="btn-primary">Escolher Plano</button>
+                </div>
+                <button class="btn-outline" onclick="switchTab(2)">Ver Parceiros</button>
+            </div>
+        </section>
+
+        <section class="white-section" style="display: none;">
+            <div class="container">
+                <h2>Nossos Parceiros</h2>
+                <p>
+                    Estabelecimentos parceiros onde você<br>
+                    pode usar seus benefícios e economizar.
+                </p>
+
+                <div class="partners-list">
+                    <div class="partner-card">
+                        <div class="partner-icon">⛽</div>
+                        <div class="partner-info">
+                            <h3>Posto Box Leste</h3>
+                            <p>Posto de Combustível</p>
+                            <div class="partner-badge">15% OFF</div>
+                            <div class="partner-details">
+                                <p>Desconto em todos os combustíveis</p>
+                                <p>📍 Av. Principal, 123 - Centro</p>
+                                <p>🕒 06:00 - 22:00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="partner-card">
+                        <div class="partner-icon">🏪</div>
+                        <div class="partner-info">
+                            <h3>Loja de Conveniência</h3>
+                            <p>Conveniência</p>
+                            <div class="partner-badge">10% OFF</div>
+                            <div class="partner-details">
+                                <p>Em produtos selecionados</p>
+                                <p>📍 Av. Principal, 123 - Centro</p>
+                                <p>🕒 24hrs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn-outline" onclick="switchTab(1)">Ver Planos</button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const tabs = document.querySelectorAll('.tab');
+        const sections = document.querySelectorAll('section');
+
+        function switchTab(index) {
+            // Remove active class from all tabs
+            tabs.forEach(t => t.classList.remove('active'));
+            // Add active class to clicked tab
+            tabs[index].classList.add('active');
+            // Hide all sections
+            sections.forEach(s => s.style.display = 'none');
+            // Show selected section
+            sections[index].style.display = 'block';
+            // Smooth scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        tabs.forEach((tab, index) => {
+            tab.addEventListener('click', () => switchTab(index));
+        });
+    </script>
+</body>
+</html>
