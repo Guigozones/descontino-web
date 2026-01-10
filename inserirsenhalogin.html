@@ -110,8 +110,13 @@
             <label class="senha-label" for="senha">Informe Sua Senha</label>
             <input class="senha-input" type="password" id="senha" placeholder="Senha">
             <a class="senha-link" href="#">Esqueceu a Senha?</a>
-            <button class="senha-btn">ENTRAR</button>
+            <button class="senha-btn" id="btn-entrar-funcionario">ENTRAR</button>
         </div>
     </div>
 </body>
+<script>
+document.getElementById('btn-entrar-funcionario').onclick = function() {
+    window.location.href = 'validarcupon.html';
+};
+</script>
 </html>

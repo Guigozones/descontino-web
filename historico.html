@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Leste - Histórico</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background: #fff;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .sidebar {
+            width: 220px;
+            background: #1e73e8;
+            color: #fff;
+            height: 100vh;
+            position: fixed;
+            left: 0;
+            top: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .sidebar-header {
+            padding: 24px 0 16px 24px;
+            font-size: 22px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .sidebar-header svg {
+            min-width: 38px;
+        }
+        .sidebar-menu {
+            flex: 1;
+        }
+        .sidebar-menu ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .sidebar-menu li {
+            padding: 14px 0 14px 32px;
+            font-size: 16px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: background 0.2s;
+        }
+        .sidebar-menu li:hover, .sidebar-menu li.active {
+            background: #1976d2;
+        }
+        .sidebar-footer {
+            padding: 18px 0 18px 18px;
+            border-top: 1px solid #bdbdbd;
+        }
+        .btn-sair {
+            background: #fff;
+            color: #e53935;
+            border: none;
+            border-radius: 8px;
+            padding: 7px 18px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .btn-sair svg {
+            vertical-align: middle;
+        }
+        .main-content {
+            margin-left: 220px;
+            padding: 36px 36px 0 36px;
+        }
+        .main-content h2 {
+            margin: 0 0 2px 0;
+            font-size: 24px;
+        }
+        .main-content .subtitle {
+            color: #888;
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .history-list {
+            margin-top: 18px;
+        }
+        .history-item {
+            background: #fff;
+            border: 1.5px solid #bdbdbd;
+            border-radius: 10px;
+            padding: 18px 24px 14px 24px;
+            margin-bottom: 18px;
+            display: flex;
+            align-items: flex-start;
+            gap: 18px;
+        }
+        .history-icon {
+            margin-top: 2px;
+        }
+        .history-info {
+            flex: 1;
+        }
+        .history-title {
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 2px;
+        }
+        .history-time {
+            color: #888;
+            font-size: 14px;
+            margin-bottom: 2px;
+        }
+        .history-client {
+            color: #888;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div>
+            <div class="sidebar-header">
+                <svg width="38" height="38" viewBox="0 0 52 52" fill="white">
+                    <rect width="52" height="52" rx="12" fill="#1e73e8"/>
+                    <path d="M10 18c0-1.1.9-2 2-2h28c1.1 0 2 .9 2 2v3H10v-3zm0 6h32v12c0 1.1-.9 2-2 2H12c-1.1 0-2-.9-2-2V24z" fill="white"/>
+                </svg>
+                Box Leste
+            </div>
+            <div class="sidebar-menu">
+                <ul>
+                    <li id="menu-validar">
+                        <span style="display:inline-block;vertical-align:middle;margin-right:8px;">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="2" y="7" width="20" height="13" rx="2" stroke="#fff" stroke-width="2"/><path d="M7 7V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2" stroke="#fff" stroke-width="2"/><circle cx="12" cy="13.5" r="3.5" stroke="#fff" stroke-width="2"/></svg>
+                        </span>
+                        Validar Cupom
+                    </li>
+                    <li class="active" id="menu-historico">
+                        <span style="display:inline-block;vertical-align:middle;margin-right:8px;">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#fff" stroke-width="2"/><path d="M3 7l9 6 9-6" stroke="#fff" stroke-width="2"/></svg>
+                        </span>
+                        Histórico
+                    </li>
+                    <li id="menu-perfil">
+                        <span style="display:inline-block;vertical-align:middle;margin-right:8px;">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="#fff" stroke-width="2"/><path d="M4 20v-1a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v1" stroke="#fff" stroke-width="2"/></svg>
+                        </span>
+                        Perfil
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="sidebar-footer">
+            <button class="btn-sair" onclick="window.location.href='index.html'">
+                <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M16 17l5-5m0 0l-5-5m5 5H9" stroke="#e53935" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 12H9" stroke="#e53935" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Sair
+            </button>
+        </div>
+    </div>
+    <div class="main-content">
+        <h2>Histórico</h2>
+        <div class="subtitle">Acesse o histórico de validações</div>
+        <div class="history-list">
+            <div class="history-item">
+                <span class="history-icon">
+                    <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" stroke="#222" stroke-width="2"/><path d="M4 20v-1a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v1" stroke="#222" stroke-width="2"/></svg>
+                </span>
+                <div class="history-info">
+                    <div class="history-title">10% de Desconto</div>
+                    <div class="history-time">Utilizado à 1h</div>
+                    <div class="history-client">Cliente: Carlos Eduardo</div>
+                </div>
+            </div>
+            <div class="history-item">
+                <span class="history-icon">
+                    <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" stroke="#222" stroke-width="2"/><path d="M4 20v-1a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v1" stroke="#222" stroke-width="2"/></svg>
+                </span>
+                <div class="history-info">
+                    <div class="history-title">5% de Desconto</div>
+                    <div class="history-time">Utilizado à 2hrs</div>
+                    <div class="history-client">Cliente: Lucas Eduardo</div>
+                </div>
+            </div>
+            <div class="history-item">
+                <span class="history-icon">
+                    <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" stroke="#222" stroke-width="2"/><path d="M4 20v-1a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v1" stroke="#222" stroke-width="2"/></svg>
+                </span>
+                <div class="history-info">
+                    <div class="history-title">15% de Desconto</div>
+                    <div class="history-time">Utilizado à 1d</div>
+                    <div class="history-client">Cliente: Guilherme Oliveira</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+    document.getElementById('menu-validar').onclick = function() {
+        window.location.href = 'validarcupon.html';
+    };
+    </script>
+</body>
+</html>
