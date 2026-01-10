@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Leste - Cadastro Responsável</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background: #1e73e8;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .main-container {
+            min-height: 100vh;
+            background: #1e73e8;
+        }
+        .header-bar {
+            background: #1e73e8;
+            color: #fff;
+            padding: 18px 0 10px 0;
+            display: flex;
+            align-items: center;
+        }
+        .header-bar .icon {
+            margin-left: 18px;
+            margin-right: 10px;
+        }
+        .header-bar .header-title {
+            font-size: 22px;
+            font-weight: bold;
+            display: block;
+        }
+        .header-bar .header-sub {
+            font-size: 13px;
+            color: #e3e3e3;
+            display: block;
+        }
+        .divider {
+            border: none;
+            border-top: 2px solid #bdbdbd;
+            margin: 0 0 32px 0;
+        }
+        .cadastro-box {
+            margin: 32px 36px 0 36px;
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+        }
+        .cadastro-label {
+            color: #bdbdbd;
+            font-size: 15px;
+            margin-bottom: 4px;
+            margin-top: 8px;
+        }
+        .cadastro-input {
+            font-size: 16px;
+            padding: 10px 8px;
+            border: none;
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 32px;
+            outline: none;
+            background: #1e73e8;
+            color: #fff;
+        }
+        .cadastro-input::placeholder {
+            color: #e3e3e3;
+        }
+        .cadastro-btn {
+            background: #fff;
+            color: #1e73e8;
+            border: none;
+            border-radius: 8px;
+            padding: 13px 0;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            margin-bottom: 18px;
+            margin-top: 8px;
+            width: 100%;
+        }
+        .cadastro-btn:hover {
+            background: #e3e3e3;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="header-bar">
+            <span class="icon">
+                <svg width="38" height="38" viewBox="0 0 52 52" fill="white">
+                    <rect width="52" height="52" rx="12" fill="#2196f3"/>
+                    <path d="M10 18c0-1.1.9-2 2-2h28c1.1 0 2 .9 2 2v3H10v-3zm0 6h32v12c0 1.1-.9 2-2 2H12c-1.1 0-2-.9-2-2V24z" fill="white"/>
+                </svg>
+            </span>
+            <div>
+                <span class="header-title">Box Leste</span><br>
+                <span class="header-sub">Cadastro</span>
+            </div>
+        </div>
+        <hr class="divider">
+        <div class="cadastro-box">
+            <label class="cadastro-label" for="nome">Informe o nome do responsável</label>
+            <input class="cadastro-input" type="text" id="nome" placeholder="Nome">
+            <button class="cadastro-btn" id="btn-avancar-responsavel">AVANÇAR</button>
+        </div>
+    </div>
+</body>
+<script>
+document.getElementById('btn-avancar-responsavel').onclick = function() {
+    window.location.href = 'cadastrarnomecnpj.html';
+};
+</script>
+</html>

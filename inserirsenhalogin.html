@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Leste - Login 2</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background: #fff;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .main-container {
+            min-height: 100vh;
+            background: #fff;
+        }
+        .header-bar {
+            background: #1e73e8;
+            color: #fff;
+            padding: 18px 0 10px 0;
+            display: flex;
+            align-items: center;
+        }
+        .header-bar .icon {
+            margin-left: 18px;
+            margin-right: 10px;
+        }
+        .header-bar .header-title {
+            font-size: 22px;
+            font-weight: bold;
+            display: block;
+        }
+        .header-bar .header-sub {
+            font-size: 13px;
+            color: #e3e3e3;
+            display: block;
+        }
+        .senha-box {
+            margin: 32px 24px 0 24px;
+            padding: 10px 8px 24px 8px;
+            background: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+        }
+        .senha-label {
+            color: #bdbdbd;
+            font-size: 15px;
+            margin-bottom: 4px;
+            margin-top: 8px;
+        }
+        .senha-input {
+            font-size: 16px;
+            padding: 10px 8px;
+            border: none;
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 12px;
+            outline: none;
+            background: #fff;
+        }
+        .senha-link {
+            color: #2196f3;
+            font-size: 13px;
+            text-align: right;
+            text-decoration: underline;
+            cursor: pointer;
+            margin-bottom: 24px;
+            margin-top: 2px;
+        }
+        .senha-btn {
+            background: #1e73e8;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            padding: 13px 0;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            margin-bottom: 18px;
+            margin-top: 8px;
+            width: 100%;
+        }
+        .senha-btn:hover {
+            background: #1976d2;
+        }
+        @media (min-width: 700px) {
+            .main-container {
+                width: 98vw;
+                max-width: 98vw;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="header-bar">
+            <span class="icon">
+                <svg width="38" height="38" viewBox="0 0 52 52" fill="white">
+                    <rect width="52" height="52" rx="12" fill="#2196f3"/>
+                    <path d="M10 18c0-1.1.9-2 2-2h28c1.1 0 2 .9 2 2v3H10v-3zm0 6h32v12c0 1.1-.9 2-2 2H12c-1.1 0-2-.9-2-2V24z" fill="white"/>
+                </svg>
+            </span>
+            <div>
+                <span class="header-title">Box Leste</span><br>
+                <span class="header-sub">Login</span>
+            </div>
+        </div>
+        <div class="senha-box">
+            <label class="senha-label" for="senha">Informe Sua Senha</label>
+            <input class="senha-input" type="password" id="senha" placeholder="Senha">
+            <a class="senha-link" href="#">Esqueceu a Senha?</a>
+            <button class="senha-btn">ENTRAR</button>
+        </div>
+    </div>
+</body>
+</html>
